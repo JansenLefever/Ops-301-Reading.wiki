@@ -1,0 +1,3 @@
+   Network segmentation sounds vital. I would imagine that if you set up a dead end for a hacker that you could set an alert for whenever someone entered that part of the network. It's a step in the right direction though I wouldn't rely on it working all the time. Zero-trust and all that. Setting up your network in chunks almost seems like group policy on the network level.  
+
+   CIDR still kind of confuses me. I guess it lets you know how many systems your network can hold. I know that the bigger the number the smaller the network. I guess you would only see this is huge companies.
