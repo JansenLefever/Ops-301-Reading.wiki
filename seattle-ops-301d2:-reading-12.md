@@ -1,0 +1,3 @@
+   From the looks of it, Setting up a RADIUS is kind of like setting up firewall rules. You need to set up different modules and those modules need to be talking each other. They do different things like check the auth type and know passwords. As long as you have things set up accordingly it should go smoothly. 
+
+   It seems like RADIUS is one way to accomplish AAA. Once you stand up a ACS server you need to give it accounts, authorizations and authentication methods. RADUIS, I'm guessing, is how we'll go about doing that. Looks like we'll also have to configure a router and establish a NAS to work off of. 
